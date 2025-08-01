@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/webhook-image-sender/static/css/main.88b9f836.css",
+    "main.js": "/webhook-image-sender/static/js/main.aff435a2.js",
+    "static/js/453.a91cc77a.chunk.js": "/webhook-image-sender/static/js/453.a91cc77a.chunk.js",
+    "index.html": "/webhook-image-sender/index.html",
+    "main.88b9f836.css.map": "/webhook-image-sender/static/css/main.88b9f836.css.map",
+    "main.aff435a2.js.map": "/webhook-image-sender/static/js/main.aff435a2.js.map",
+    "453.a91cc77a.chunk.js.map": "/webhook-image-sender/static/js/453.a91cc77a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.88b9f836.css",
+    "static/js/main.aff435a2.js"
+  ]
+}
